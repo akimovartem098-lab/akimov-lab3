@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Ветклиника</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Ветеринарная клиника</h1>
+    <h2>Запись питомца к врачу</h2>
+
+    <form id="form">
+        <p>Имя питомца: <input type="text" id="petName" required></p>
+        <p>Возраст питомца: <input type="number" min="0" required></p>
+        <p>Имя владельца: <input type="text" required></p>
+        <p>Тип питомца:
+            <select>
+                <option>Кошка</option>
+                <option>Собака</option>
+                <option>Другое</option>
+            </select>
+        </p>
+        <p>Описание болезни:<br><textarea required></textarea></p>
+        <p>Номер телефона: <input type="tel" required></p>
+        <button type="submit">Записаться</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
