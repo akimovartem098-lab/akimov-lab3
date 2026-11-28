@@ -9,10 +9,10 @@
     <h1>Ветеринарная клиника</h1>
     <h2>Запись питомца к врачу</h2>
 
-    <form id="form">
-        <p>Имя питомца: <input type="text" id="petName" required></p>
-        <p>Возраст питомца: <input type="number" min="0" required></p>
-        <p>Имя владельца: <input type="text" required></p>
+    <form id="form" novalidate>
+        <p>Имя питомца: <input type="text" id="petName"></p>
+        <p>Возраст питомца: <input type="number" id="petAge"></p>
+        <p>Имя владельца: <input type="text" id="owner"></p>
         <p>Тип питомца:
             <select>
                 <option>Кошка</option>
@@ -20,8 +20,8 @@
                 <option>Другое</option>
             </select>
         </p>
-        <p>Описание болезни:<br><textarea required></textarea></p>
-        <p>Номер телефона: <input type="tel" required></p>
+        <p>Описание болезни:<br><textarea id="illness"></textarea></p>
+        <p>Номер телефона: <input type="tel" id="phone"></p>
         <button type="submit">Записаться</button>
     </form>
 
